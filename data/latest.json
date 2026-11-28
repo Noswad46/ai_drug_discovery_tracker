@@ -1,12 +1,12 @@
 {
-  "snapshot_date": "2026-11-25",
-  "generated_at_utc": "2026-11-25T17:52:14+00:00",
+  "snapshot_date": "2026-11-28",
+  "generated_at_utc": "2026-11-28T23:49:07+00:00",
   "source": {
     "api": "ClinicalTrials.gov API v2",
     "endpoint": "https://clinicaltrials.gov/api/v2/studies"
   },
   "seed_file": "seed-list.csv",
-  "seed_sha256": "b388b3a42316b852",
+  "seed_sha256": "cb9264cecdddc573",
   "mode": "live",
   "api_calls": 149,
   "sponsors_swept": [
@@ -56,7 +56,7 @@
     },
     {
       "sponsor": "Sumitomo Pharma",
-      "trials": 269
+      "trials": 270
     },
     {
       "sponsor": "Takeda",
@@ -492,7 +492,7 @@
           "start_date": "2025-04-25",
           "primary_completion_date": "2028-03-31",
           "completion_date": "2029-03-31",
-          "last_update_posted": "2026-09-01",
+          "last_update_posted": "2026-11-27",
           "results_first_posted": null,
           "has_results": false,
           "lead_sponsor": "InSilico Medicine Hong Kong Limited",
@@ -527,7 +527,7 @@
         "latest_trial_start": "2025-04-25",
         "next_primary_completion": "2028-03-31",
         "has_results": false,
-        "last_update_posted": "2026-09-01",
+        "last_update_posted": "2026-11-27",
         "stage_first_start": {
           "Phase 1": "2025-04-25"
         }
@@ -578,7 +578,7 @@
           "start_date": "2025-12-10",
           "primary_completion_date": "2027-08-15",
           "completion_date": "2027-08-30",
-          "last_update_posted": "2026-10-29",
+          "last_update_posted": "2026-11-27",
           "results_first_posted": null,
           "has_results": false,
           "lead_sponsor": "InSilico Medicine Hong Kong Limited",
@@ -653,7 +653,7 @@
         "latest_trial_start": "2025-12-10",
         "next_primary_completion": "2027-08-15",
         "has_results": false,
-        "last_update_posted": "2026-10-29",
+        "last_update_posted": "2026-11-27",
         "stage_first_start": {
           "Phase 2": "2025-12-10",
           "Phase 1": "2023-11-08"
@@ -925,10 +925,10 @@
           ],
           "enrollment": 159,
           "enrollment_type": "ESTIMATED",
-          "start_date": "2026-12-30",
+          "start_date": "2027-05-30",
           "primary_completion_date": "2029-12-30",
           "completion_date": "2030-12-30",
-          "last_update_posted": "2026-07-23",
+          "last_update_posted": "2026-11-27",
           "results_first_posted": null,
           "has_results": false,
           "lead_sponsor": "InSilico Medicine Hong Kong Limited",
@@ -961,13 +961,13 @@
         "trial_count": 1,
         "active_trials": 1,
         "total_enrolment": 159,
-        "first_trial_start": "2026-12-30",
-        "latest_trial_start": "2026-12-30",
+        "first_trial_start": "2027-05-30",
+        "latest_trial_start": "2027-05-30",
         "next_primary_completion": "2029-12-30",
         "has_results": false,
-        "last_update_posted": "2026-07-23",
+        "last_update_posted": "2026-11-27",
         "stage_first_start": {
-          "Phase 1": "2026-12-30"
+          "Phase 1": "2027-05-30"
         }
       }
     },
@@ -1351,10 +1351,10 @@
           ],
           "enrollment": 90,
           "enrollment_type": "ESTIMATED",
-          "start_date": "2026-09",
+          "start_date": "2026-12",
           "primary_completion_date": "2031-01",
           "completion_date": "2031-01",
-          "last_update_posted": "2026-09-29",
+          "last_update_posted": "2026-11-27",
           "results_first_posted": null,
           "has_results": false,
           "lead_sponsor": "Recursion Pharmaceuticals Inc.",
@@ -1384,13 +1384,13 @@
         "trial_count": 1,
         "active_trials": 1,
         "total_enrolment": 90,
-        "first_trial_start": "2026-09",
-        "latest_trial_start": "2026-09",
+        "first_trial_start": "2026-12",
+        "latest_trial_start": "2026-12",
         "next_primary_completion": "2031-01",
         "has_results": false,
-        "last_update_posted": "2026-09-29",
+        "last_update_posted": "2026-11-27",
         "stage_first_start": {
-          "Phase 1": "2026-09"
+          "Phase 1": "2026-12"
         }
       }
     },
@@ -8594,18 +8594,21 @@
       "indication": "Periprosthetic joint infection",
       "therapy_area": "infectious",
       "therapy_area_group": "infectious",
-      "seed_phase": "Phase 1",
-      "seed_status": "unclear: VERIFY",
-      "status_class": "unclear",
+      "seed_phase": "Phase 2/3",
+      "seed_status": "active: Phase 1 (NCT05137314) completed 2022; Phase 2/3 NCT07214311 recruiting since Feb 2026, n=240",
+      "status_class": "active",
       "first_in_human_date": "2021",
-      "seed_nct_ids": [],
+      "seed_nct_ids": [
+        "NCT05137314",
+        "NCT07214311"
+      ],
       "other_registry_ids": [],
       "ai_role": "molecule_design",
       "ai_role_group": "molecule_design",
       "confidence": "medium",
       "source_url": "https://www.peptilogics.com",
-      "last_checked": "2026-11-19",
-      "needs_verification": true,
+      "last_checked": "2026-11-28",
+      "needs_verification": false,
       "trials": [
         {
           "nct_id": "NCT07214311",
@@ -8686,12 +8689,12 @@
       "stale_from": null,
       "derived": {
         "phase": "Phase 2/3",
-        "phase_basis": "ctgov",
+        "phase_basis": "both",
         "phase_bucket": "Phase 2",
         "ctgov_phase": "Phase 2/3",
-        "phase_ahead_of_seed": true,
+        "phase_ahead_of_seed": false,
         "status": "active",
-        "status_resolved_from_ctgov": true,
+        "status_resolved_from_ctgov": false,
         "trial_count": 2,
         "active_trials": 1,
         "total_enrolment": 254,
@@ -11661,7 +11664,7 @@
         "PEP07"
       ],
       "url": "https://clinicaltrials.gov/study/NCT05983523",
-      "first_seen": "2026-11-25",
+      "first_seen": "2026-11-28",
       "review_status": "pending"
     },
     {
@@ -11680,7 +11683,7 @@
         "PEP07"
       ],
       "url": "https://clinicaltrials.gov/study/NCT05659732",
-      "first_seen": "2026-11-25",
+      "first_seen": "2026-11-28",
       "review_status": "pending"
     },
     {
@@ -11701,7 +11704,7 @@
         "LY3832479"
       ],
       "url": "https://clinicaltrials.gov/study/NCT04427501",
-      "first_seen": "2026-11-25",
+      "first_seen": "2026-11-28",
       "review_status": "pending"
     }
   ],
@@ -11712,122 +11715,8 @@
     "candidates_pending": 3
   },
   "changes_since_previous": {
-    "previous_snapshot": "2026-11-23",
-    "count": 15,
-    "changes": [
-      {
-        "type": "trial_status_change",
-        "drug": "dexmedetomidine sublingual",
-        "key": "dexmedetomidine-sublingual",
-        "company": "BioXcel Therapeutics",
-        "nct_id": "NCT05025605",
-        "from": "RECRUITING",
-        "to": "ACTIVE_NOT_RECRUITING",
-        "detail": "NCT05025605: RECRUITING -> ACTIVE_NOT_RECRUITING"
-      },
-      {
-        "type": "trial_added",
-        "drug": "BPM31510",
-        "key": "bpm31510",
-        "company": "BPGbio",
-        "nct_id": "NCT00605709",
-        "detail": "NCT00605709 linked (WITHDRAWN)"
-      },
-      {
-        "type": "trial_added",
-        "drug": "BPM31510",
-        "key": "bpm31510",
-        "company": "BPGbio",
-        "nct_id": "NCT00604890",
-        "detail": "NCT00604890 linked (COMPLETED)"
-      },
-      {
-        "type": "trial_added",
-        "drug": "BPM31510",
-        "key": "bpm31510",
-        "company": "BPGbio",
-        "nct_id": "NCT00652080",
-        "detail": "NCT00652080 linked (COMPLETED)"
-      },
-      {
-        "type": "trial_added",
-        "drug": "BPM31510",
-        "key": "bpm31510",
-        "company": "BPGbio",
-        "nct_id": "NCT01251562",
-        "detail": "NCT01251562 linked (COMPLETED)"
-      },
-      {
-        "type": "trial_added",
-        "drug": "BPM31510",
-        "key": "bpm31510",
-        "company": "BPGbio",
-        "nct_id": "NCT01957735",
-        "detail": "NCT01957735 linked (COMPLETED)"
-      },
-      {
-        "type": "drug_added",
-        "drug": "ISM9528",
-        "key": "ism9528",
-        "company": "Insilico Medicine",
-        "detail": "added to the seed list at Phase 1"
-      },
-      {
-        "type": "drug_added",
-        "drug": "ABCL575",
-        "key": "abcl575",
-        "company": "AbCellera",
-        "detail": "added to the seed list at Phase 1"
-      },
-      {
-        "type": "drug_added",
-        "drug": "VENT-03",
-        "key": "vent-03",
-        "company": "Ventus Therapeutics",
-        "detail": "added to the seed list at Phase 2"
-      },
-      {
-        "type": "drug_added",
-        "drug": "RLY-5836",
-        "key": "rly-5836",
-        "company": "Relay Therapeutics",
-        "detail": "added to the seed list at Phase 1"
-      },
-      {
-        "type": "drug_added",
-        "drug": "LP-284",
-        "key": "lp-284",
-        "company": "Lantern Pharma",
-        "detail": "added to the seed list at Phase 1"
-      },
-      {
-        "type": "drug_added",
-        "drug": "EVX-02",
-        "key": "evx-02",
-        "company": "Evaxion Biotech",
-        "detail": "added to the seed list at Phase 1/2"
-      },
-      {
-        "type": "drug_added",
-        "drug": "bavisant",
-        "key": "bavisant",
-        "company": "BenevolentAI",
-        "detail": "added to the seed list at Phase 2"
-      },
-      {
-        "type": "drug_added",
-        "drug": "talabostat",
-        "key": "talabostat",
-        "company": "BioXcel Therapeutics",
-        "detail": "added to the seed list at Phase 2"
-      },
-      {
-        "type": "drug_added",
-        "drug": "BPM31543",
-        "key": "bpm31543",
-        "company": "BPGbio",
-        "detail": "added to the seed list at Phase 1"
-      }
-    ]
+    "previous_snapshot": "2026-11-25",
+    "count": 0,
+    "changes": []
   }
 }
