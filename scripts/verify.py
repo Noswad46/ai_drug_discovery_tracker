@@ -59,12 +59,15 @@ OFF_REGISTRY = ("target", "indication", "filing", "licens", "programme",
 def bucket(drug: dict) -> str:
     derived = drug.get("derived", {})
     note = (drug.get("seed_status") or "").lower()
+    # A phase conflict outranks everything else: it is concrete, checkable, and
+    # flagged on the public page, so it must not be filed behind whatever else
+    # the row's note happens to ask about.
+    if derived.get("phase_ahead_of_seed"):
+        return "ahead"
     if any(word in note for word in OFF_REGISTRY):
         return "open_question"
     if not derived.get("trial_count"):
         return "no_trials"
-    if derived.get("phase_ahead_of_seed"):
-        return "ahead"
     if derived.get("status") == "unclear":
         return "status_unclear"
     return "settled"
@@ -94,7 +97,13 @@ def main() -> int:
         print("no data/latest.json — run scripts/refresh.py first", file=sys.stderr)
         return 1
 
-    flagged = [d for d in latest.get("drugs", []) if d.get("needs_verification")]
+    # A row whose registry phase outruns the seed needs a human whether or not
+    # anyone remembered to type a VERIFY note on it — keying off the note alone
+    # hid four real conflicts (ISM6331, ISM3412, ISM5411, ACCG-2671).
+    flagged = [
+        d for d in latest.get("drugs", [])
+        if d.get("needs_verification") or d.get("derived", {}).get("phase_ahead_of_seed")
+    ]
     buckets: dict[str, list] = {"settled": [], "ahead": [], "status_unclear": [],
                                 "open_question": [], "no_trials": []}
     for drug in flagged:
