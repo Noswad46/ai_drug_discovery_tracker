@@ -1,17 +1,25 @@
 [
   {
     "date": "2026-11-28",
-    "generated_at_utc": "2026-11-28T23:49:07+00:00",
+    "generated_at_utc": "2026-11-29T01:45:15+00:00",
     "previous_snapshot": "2026-11-25",
     "mode": "live",
     "totals": {
-      "drugs": 76,
-      "trials": 181,
-      "drugs_with_trials": 67,
+      "drugs": 75,
+      "trials": 179,
+      "drugs_with_trials": 66,
       "candidates_pending": 3
     },
-    "change_count": 0,
-    "changes": [],
+    "change_count": 1,
+    "changes": [
+      {
+        "type": "drug_removed",
+        "drug": "lirafugratinib",
+        "key": "lirafugratinib",
+        "company": "Elevar Therapeutics",
+        "detail": "removed from the seed list"
+      }
+    ],
     "warnings": []
   },
   {

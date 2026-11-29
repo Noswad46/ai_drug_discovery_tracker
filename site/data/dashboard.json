@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_at_utc": "2026-11-28T23:49:07+00:00",
+  "generated_at_utc": "2026-11-29T01:45:15+00:00",
   "last_refresh": "2026-11-28",
   "previous_refresh": "2026-11-25",
   "refresh_mode": "live",
   "snapshot_count": 5,
   "seed_file": "seed-list.csv",
-  "seed_sha256": "cb9264cecdddc573",
-  "api_calls": 149,
+  "seed_sha256": "360d4f78b94c9295",
+  "api_calls": 146,
   "sponsors_swept": [
    "AbCellera",
    "Absci",
@@ -17,7 +17,6 @@
    "BioXcel Therapeutics",
    "Cellarity",
    "Drug Farm",
-   "Elevar Therapeutics",
    "Enveda Biosciences",
    "Evaxion Biotech",
    "Exscientia",
@@ -772,22 +771,6 @@
     "url": "https://clinicaltrials.gov/study/NCT06566079",
     "trial_phase": [
      "PHASE1",
-     "PHASE2"
-    ]
-   },
-   {
-    "source": "ctgov",
-    "subject": "lirafugratinib",
-    "drug_key": "lirafugratinib",
-    "company": "Elevar Therapeutics",
-    "phase": "Phase 2",
-    "type": "readout",
-    "type_label": "Primary completion due",
-    "date_label": "Sep 2027",
-    "start": "2027-09-01",
-    "nct_id": "NCT07359820",
-    "url": "https://clinicaltrials.gov/study/NCT07359820",
-    "trial_phase": [
      "PHASE2"
     ]
    },
@@ -4245,132 +4228,6 @@
      ],
      "url": "https://clinicaltrials.gov/study/NCT07584226",
      "match_reason": "code:RLY-8161"
-    }
-   ]
-  },
-  {
-   "key": "lirafugratinib",
-   "drug_name": "lirafugratinib",
-   "alt_codes": [
-    "RLY-4008"
-   ],
-   "company": "Elevar Therapeutics",
-   "company_clean": "Elevar Therapeutics",
-   "partner": "Relay Therapeutics (originator)",
-   "ai_platform": "Relay Dynamo",
-   "modality": "small molecule",
-   "modality_group": "small molecule",
-   "target": "FGFR2",
-   "indication": "FGFR2-altered cholangiocarcinoma",
-   "therapy_area": "oncology",
-   "therapy_area_group": "oncology",
-   "seed_phase": "Phase 2",
-   "seed_status": "unclear: licensed to Elevar 2024; VERIFY filing status",
-   "first_in_human_date": "2020",
-   "ai_role": "molecule_design",
-   "ai_role_group": "molecule_design",
-   "confidence": "medium",
-   "source_url": "https://relaytx.com",
-   "last_checked": "2026-11-19",
-   "needs_verification": true,
-   "other_registry_ids": [],
-   "stale_from": null,
-   "derived": {
-    "phase": "Phase 2",
-    "phase_basis": "both",
-    "phase_bucket": "Phase 2",
-    "ctgov_phase": "Phase 2",
-    "phase_ahead_of_seed": false,
-    "status": "active",
-    "status_resolved_from_ctgov": true,
-    "trial_count": 2,
-    "active_trials": 1,
-    "total_enrolment": 520,
-    "first_trial_start": "2020-09-02",
-    "latest_trial_start": "2026-06-04",
-    "next_primary_completion": "2027-09",
-    "has_results": false,
-    "last_update_posted": "2026-11-09",
-    "stage_first_start": {
-     "Phase 2": "2026-06-04",
-     "Phase 1": "2020-09-02"
-    }
-   },
-   "trials": [
-    {
-     "nct_id": "NCT07359820",
-     "title": "A Study of Lirafugratinib in Non-CCA Solid Tumors With FGFR2 Fusion or Rearrangement",
-     "overall_status": "RECRUITING",
-     "why_stopped": null,
-     "phases": [
-      "PHASE2"
-     ],
-     "enrollment": 30,
-     "enrollment_type": "ESTIMATED",
-     "start_date": "2026-06-04",
-     "primary_completion_date": "2027-09",
-     "completion_date": "2028-12",
-     "last_update_posted": "2026-11-09",
-     "has_results": false,
-     "lead_sponsor": "Elevar Therapeutics",
-     "conditions": [
-      "FGFR2 Gene Fusion/Rearrangement",
-      "Other Solid Tumors, Adult"
-     ],
-     "countries": [
-      "France",
-      "South Korea",
-      "Spain",
-      "United Kingdom",
-      "United States"
-     ],
-     "url": "https://clinicaltrials.gov/study/NCT07359820",
-     "match_reason": "code:RLY-4008"
-    },
-    {
-     "nct_id": "NCT04526106",
-     "title": "REFOCUS: A First-in-Human Study of Highly Selective FGFR2 Inhibitor, RLY-4008, in Patients With ICC and Other Advanced Solid Tumors",
-     "overall_status": "COMPLETED",
-     "why_stopped": null,
-     "phases": [
-      "PHASE1",
-      "PHASE2"
-     ],
-     "enrollment": 490,
-     "enrollment_type": "ACTUAL",
-     "start_date": "2020-09-02",
-     "primary_completion_date": "2025-09-05",
-     "completion_date": "2025-09-05",
-     "last_update_posted": "2026-02-27",
-     "has_results": false,
-     "lead_sponsor": "Elevar Therapeutics",
-     "conditions": [
-      "FGFR2 Amplification",
-      "FGFR2 Gene Mutation",
-      "FGFR2 Gene Fusion/Rearrangement",
-      "FGFR2 Gene Translocation",
-      "FGFR2 Gene Activation",
-      "Intrahepatic Cholangiocarcinoma",
-      "Cholangiocarcinoma",
-      "Other Solid Tumors, Adult"
-     ],
-     "countries": [
-      "Australia",
-      "France",
-      "Germany",
-      "Hong Kong",
-      "Italy",
-      "Netherlands",
-      "Singapore",
-      "South Korea",
-      "Spain",
-      "Sweden",
-      "Taiwan",
-      "United Kingdom",
-      "United States"
-     ],
-     "url": "https://clinicaltrials.gov/study/NCT04526106",
-     "match_reason": "code:RLY-4008"
     }
    ]
   },
@@ -9956,31 +9813,47 @@
   },
   {
    "date": "2026-11-28",
-   "drugs": 76,
-   "trials": 181,
+   "drugs": 75,
+   "trials": 179,
    "stage_counts": {
     "Phase 3": 6,
     "Phase 1": 49,
-    "Phase 2": 18,
+    "Phase 2": 17,
     "Filed": 1,
     "Approved": 2
    },
-   "change_count": 0
+   "change_count": 1
   }
  ],
- "changes_since_last_refresh": [],
+ "changes_since_last_refresh": [
+  {
+   "type": "drug_removed",
+   "drug": "lirafugratinib",
+   "key": "lirafugratinib",
+   "company": "Elevar Therapeutics",
+   "detail": "removed from the seed list"
+  }
+ ],
  "changelog": [
   {
    "date": "2026-11-28",
    "previous_snapshot": "2026-11-25",
-   "change_count": 0,
+   "change_count": 1,
    "totals": {
-    "drugs": 76,
-    "trials": 181,
-    "drugs_with_trials": 67,
+    "drugs": 75,
+    "trials": 179,
+    "drugs_with_trials": 66,
     "candidates_pending": 3
    },
-   "changes": [],
+   "changes": [
+    {
+     "type": "drug_removed",
+     "drug": "lirafugratinib",
+     "key": "lirafugratinib",
+     "company": "Elevar Therapeutics",
+     "detail": "removed from the seed list"
+    }
+   ],
    "warning_count": 0
   },
   {
