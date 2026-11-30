@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-11-30",
+    "generated_at_utc": "2026-11-30T19:14:18+00:00",
+    "previous_snapshot": "2026-11-28",
+    "mode": "live",
+    "totals": {
+      "drugs": 75,
+      "trials": 179,
+      "drugs_with_trials": 66,
+      "candidates_pending": 3
+    },
+    "change_count": 1,
+    "changes": [
+      {
+        "type": "trial_status_change",
+        "drug": "NDI-101150",
+        "key": "ndi-101150",
+        "company": "Nimbus Therapeutics",
+        "nct_id": "NCT05128487",
+        "from": "ACTIVE_NOT_RECRUITING",
+        "to": "UNKNOWN",
+        "detail": "NCT05128487: ACTIVE_NOT_RECRUITING -> UNKNOWN"
+      }
+    ],
+    "warnings": []
+  },
+  {
     "date": "2026-11-28",
     "generated_at_utc": "2026-11-29T01:45:15+00:00",
     "previous_snapshot": "2026-11-25",

@@ -1,6 +1,6 @@
 {
-  "snapshot_date": "2026-11-28",
-  "generated_at_utc": "2026-11-29T01:45:15+00:00",
+  "snapshot_date": "2026-11-30",
+  "generated_at_utc": "2026-11-30T19:14:18+00:00",
   "source": {
     "api": "ClinicalTrials.gov API v2",
     "endpoint": "https://clinicaltrials.gov/api/v2/studies"
@@ -8,7 +8,7 @@
   "seed_file": "seed-list.csv",
   "seed_sha256": "360d4f78b94c9295",
   "mode": "live",
-  "api_calls": 146,
+  "api_calls": 145,
   "sponsors_swept": [
     "AbCellera",
     "Absci",
@@ -3880,8 +3880,8 @@
           "title": "A Study of NDI 1150-101 in Patients With Solid Tumors",
           "org_study_id": "1150-101",
           "secondary_ids": [],
-          "overall_status": "ACTIVE_NOT_RECRUITING",
-          "last_known_status": null,
+          "overall_status": "UNKNOWN",
+          "last_known_status": "ACTIVE_NOT_RECRUITING",
           "why_stopped": null,
           "study_type": "INTERVENTIONAL",
           "phases": [
@@ -3925,7 +3925,7 @@
         "status": "active",
         "status_resolved_from_ctgov": false,
         "trial_count": 1,
-        "active_trials": 1,
+        "active_trials": 0,
         "total_enrolment": 106,
         "first_trial_start": "2021-11-05",
         "latest_trial_start": "2021-11-05",
@@ -11515,7 +11515,7 @@
         "PEP07"
       ],
       "url": "https://clinicaltrials.gov/study/NCT05983523",
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-30",
       "review_status": "pending"
     },
     {
@@ -11534,7 +11534,7 @@
         "PEP07"
       ],
       "url": "https://clinicaltrials.gov/study/NCT05659732",
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-30",
       "review_status": "pending"
     },
     {
@@ -11555,7 +11555,7 @@
         "LY3832479"
       ],
       "url": "https://clinicaltrials.gov/study/NCT04427501",
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-30",
       "review_status": "pending"
     }
   ],
@@ -11566,15 +11566,18 @@
     "candidates_pending": 3
   },
   "changes_since_previous": {
-    "previous_snapshot": "2026-11-25",
+    "previous_snapshot": "2026-11-28",
     "count": 1,
     "changes": [
       {
-        "type": "drug_removed",
-        "drug": "lirafugratinib",
-        "key": "lirafugratinib",
-        "company": "Elevar Therapeutics",
-        "detail": "removed from the seed list"
+        "type": "trial_status_change",
+        "drug": "NDI-101150",
+        "key": "ndi-101150",
+        "company": "Nimbus Therapeutics",
+        "nct_id": "NCT05128487",
+        "from": "ACTIVE_NOT_RECRUITING",
+        "to": "UNKNOWN",
+        "detail": "NCT05128487: ACTIVE_NOT_RECRUITING -> UNKNOWN"
       }
     ]
   }
