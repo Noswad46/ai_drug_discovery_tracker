@@ -1,5 +1,96 @@
 [
   {
+    "date": "2026-12-15",
+    "generated_at_utc": "2026-12-15T01:44:35+00:00",
+    "previous_snapshot": "2026-11-30",
+    "mode": "live",
+    "totals": {
+      "drugs": 75,
+      "trials": 179,
+      "drugs_with_trials": 66,
+      "candidates_pending": 4
+    },
+    "change_count": 8,
+    "changes": [
+      {
+        "type": "trial_status_change",
+        "drug": "REC-3565",
+        "key": "rec-3565",
+        "company": "Recursion (ex-Exscientia)",
+        "nct_id": "NCT06980116",
+        "from": "RECRUITING",
+        "to": "ACTIVE_NOT_RECRUITING",
+        "detail": "NCT06980116: RECRUITING -> ACTIVE_NOT_RECRUITING"
+      },
+      {
+        "type": "results_posted",
+        "drug": "REC-2282",
+        "key": "rec-2282",
+        "company": "Recursion",
+        "nct_id": "NCT05130866",
+        "detail": "results posted for NCT05130866"
+      },
+      {
+        "type": "trial_status_change",
+        "drug": "zasocitinib",
+        "key": "zasocitinib",
+        "company": "Takeda",
+        "nct_id": "NCT06233461",
+        "from": "RECRUITING",
+        "to": "ACTIVE_NOT_RECRUITING",
+        "detail": "NCT06233461: RECRUITING -> ACTIVE_NOT_RECRUITING"
+      },
+      {
+        "type": "trial_status_change",
+        "drug": "aleniglipron",
+        "key": "aleniglipron",
+        "company": "Structure Therapeutics",
+        "nct_id": "NCT07946068",
+        "from": "NOT_YET_RECRUITING",
+        "to": "RECRUITING",
+        "detail": "NCT07946068: NOT_YET_RECRUITING -> RECRUITING"
+      },
+      {
+        "type": "enrolment_change",
+        "drug": "SIGX1094",
+        "key": "sigx1094",
+        "company": "Signet Therapeutics",
+        "nct_id": "NCT06739291",
+        "from": 102,
+        "to": 108,
+        "detail": "NCT06739291: enrolment 102 -> 108"
+      },
+      {
+        "type": "status_change",
+        "drug": "ISM9528",
+        "key": "ism9528",
+        "company": "Insilico Medicine",
+        "from": "active",
+        "to": "completed",
+        "detail": "active -> completed"
+      },
+      {
+        "type": "trial_status_change",
+        "drug": "ISM9528",
+        "key": "ism9528",
+        "company": "Insilico Medicine",
+        "nct_id": "NCT07932041",
+        "from": "RECRUITING",
+        "to": "COMPLETED",
+        "detail": "NCT07932041: RECRUITING -> COMPLETED"
+      },
+      {
+        "type": "candidate_flagged",
+        "drug": "A Phase 1/2 Study of IAM217 in Advanced/Metastatic Cancers",
+        "key": null,
+        "company": "Iambic Therapeutics, Inc",
+        "nct_id": "NCT07972458",
+        "detail": "new trial from a tracked sponsor — needs manual review"
+      }
+    ],
+    "warnings": []
+  },
+  {
     "date": "2026-11-30",
     "generated_at_utc": "2026-11-30T19:14:18+00:00",
     "previous_snapshot": "2026-11-28",

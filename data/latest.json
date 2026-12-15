@@ -1,6 +1,6 @@
 {
-  "snapshot_date": "2026-11-30",
-  "generated_at_utc": "2026-11-30T19:14:18+00:00",
+  "snapshot_date": "2026-12-15",
+  "generated_at_utc": "2026-12-15T01:44:35+00:00",
   "source": {
     "api": "ClinicalTrials.gov API v2",
     "endpoint": "https://clinicaltrials.gov/api/v2/studies"
@@ -47,11 +47,11 @@
   "sponsors_skipped": [
     {
       "sponsor": "Bristol Myers Squibb",
-      "trials": 2485
+      "trials": 2492
     },
     {
       "sponsor": "Eli Lilly",
-      "trials": 2815
+      "trials": 2818
     },
     {
       "sponsor": "Sumitomo Pharma",
@@ -387,7 +387,7 @@
       "trials": [
         {
           "nct_id": "NCT07581431",
-          "title": "A Phase 1, Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of ISM8969",
+          "title": "Study Evaluation ISM8969 in Healthy Adult and Obese Adult Participants at Risk of Cardiovascular Disease",
           "org_study_id": "ISM8969-101",
           "secondary_ids": [],
           "overall_status": "RECRUITING",
@@ -402,7 +402,7 @@
           "start_date": "2026-06-15",
           "primary_completion_date": "2027-01-29",
           "completion_date": "2027-03-31",
-          "last_update_posted": "2026-06-22",
+          "last_update_posted": "2026-12-02",
           "results_first_posted": null,
           "has_results": false,
           "lead_sponsor": "InSilico Medicine Hong Kong Limited",
@@ -439,7 +439,7 @@
         "latest_trial_start": "2026-06-15",
         "next_primary_completion": "2027-01-29",
         "has_results": false,
-        "last_update_posted": "2026-06-22",
+        "last_update_posted": "2026-12-02",
         "stage_first_start": {
           "Phase 1": "2026-06-15"
         }
@@ -491,7 +491,7 @@
           "start_date": "2025-04-25",
           "primary_completion_date": "2028-03-31",
           "completion_date": "2029-03-31",
-          "last_update_posted": "2026-11-27",
+          "last_update_posted": "2026-12-02",
           "results_first_posted": null,
           "has_results": false,
           "lead_sponsor": "InSilico Medicine Hong Kong Limited",
@@ -526,7 +526,7 @@
         "latest_trial_start": "2025-04-25",
         "next_primary_completion": "2028-03-31",
         "has_results": false,
-        "last_update_posted": "2026-11-27",
+        "last_update_posted": "2026-12-02",
         "stage_first_start": {
           "Phase 1": "2025-04-25"
         }
@@ -577,7 +577,7 @@
           "start_date": "2025-12-10",
           "primary_completion_date": "2027-08-15",
           "completion_date": "2027-08-30",
-          "last_update_posted": "2026-11-27",
+          "last_update_posted": "2026-12-02",
           "results_first_posted": null,
           "has_results": false,
           "lead_sponsor": "InSilico Medicine Hong Kong Limited",
@@ -652,7 +652,7 @@
         "latest_trial_start": "2025-12-10",
         "next_primary_completion": "2027-08-15",
         "has_results": false,
-        "last_update_posted": "2026-11-27",
+        "last_update_posted": "2026-12-02",
         "stage_first_start": {
           "Phase 2": "2025-12-10",
           "Phase 1": "2023-11-08"
@@ -826,7 +826,7 @@
         "total_enrolment": 60,
         "first_trial_start": "2024-04-25",
         "latest_trial_start": "2024-04-25",
-        "next_primary_completion": "2026-11-30",
+        "next_primary_completion": null,
         "has_results": false,
         "last_update_posted": "2026-07-24",
         "stage_first_start": {
@@ -1104,7 +1104,7 @@
           "start_date": "2023-07-10",
           "primary_completion_date": "2027-06",
           "completion_date": "2027-09",
-          "last_update_posted": "2026-06-05",
+          "last_update_posted": "2026-12-04",
           "results_first_posted": null,
           "has_results": false,
           "lead_sponsor": "Recursion Pharmaceuticals Inc.",
@@ -1210,7 +1210,7 @@
         "latest_trial_start": "2024-01-15",
         "next_primary_completion": "2027-06",
         "has_results": false,
-        "last_update_posted": "2026-06-05",
+        "last_update_posted": "2026-12-04",
         "stage_first_start": {
           "Phase 2": "2024-01-15",
           "Phase 1": "2009-12"
@@ -1670,7 +1670,7 @@
             "2024-516869-36-00",
             "2022-003475-42"
           ],
-          "overall_status": "RECRUITING",
+          "overall_status": "ACTIVE_NOT_RECRUITING",
           "last_known_status": null,
           "why_stopped": null,
           "study_type": "INTERVENTIONAL",
@@ -1682,7 +1682,7 @@
           "start_date": "2025-03-31",
           "primary_completion_date": "2028-06",
           "completion_date": "2028-12",
-          "last_update_posted": "2026-08-13",
+          "last_update_posted": "2026-12-07",
           "results_first_posted": null,
           "has_results": false,
           "lead_sponsor": "Exscientia AI Ltd., a wholly owned subsidiary of Recursion Pharmaceuticals, Inc.",
@@ -1728,7 +1728,7 @@
         "latest_trial_start": "2025-03-31",
         "next_primary_completion": "2028-06",
         "has_results": false,
-        "last_update_posted": "2026-08-13",
+        "last_update_posted": "2026-12-07",
         "stage_first_start": {
           "Phase 1": "2025-03-31"
         }
@@ -1920,9 +1920,9 @@
           "start_date": "2022-06-20",
           "primary_completion_date": "2025-08-18",
           "completion_date": "2025-08-18",
-          "last_update_posted": "2026-08-17",
-          "results_first_posted": null,
-          "has_results": false,
+          "last_update_posted": "2026-12-14",
+          "results_first_posted": "2026-12-14",
+          "has_results": true,
           "lead_sponsor": "Recursion Pharmaceuticals Inc.",
           "collaborators": [],
           "conditions": [
@@ -1958,8 +1958,8 @@
         "first_trial_start": "2022-06-20",
         "latest_trial_start": "2022-06-20",
         "next_primary_completion": null,
-        "has_results": false,
-        "last_update_posted": "2026-08-17",
+        "has_results": true,
+        "last_update_posted": "2026-12-14",
         "stage_first_start": {
           "Phase 2": "2022-06-20"
         }
@@ -2487,9 +2487,9 @@
           "enrollment": 52,
           "enrollment_type": "ESTIMATED",
           "start_date": "2024-06-18",
-          "primary_completion_date": "2026-10-31",
+          "primary_completion_date": "2026-10-14",
           "completion_date": "2026-12-31",
-          "last_update_posted": "2025-08-01",
+          "last_update_posted": "2026-12-10",
           "results_first_posted": null,
           "has_results": false,
           "lead_sponsor": "Schrödinger, Inc.",
@@ -2524,7 +2524,7 @@
         "latest_trial_start": "2024-06-18",
         "next_primary_completion": null,
         "has_results": false,
-        "last_update_posted": "2025-08-01",
+        "last_update_posted": "2026-12-10",
         "stage_first_start": {
           "Phase 1": "2024-06-18"
         }
@@ -3279,7 +3279,7 @@
             "2023-506704-14-00",
             "jRCT2051240050"
           ],
-          "overall_status": "RECRUITING",
+          "overall_status": "ACTIVE_NOT_RECRUITING",
           "last_known_status": null,
           "why_stopped": null,
           "study_type": "INTERVENTIONAL",
@@ -3291,7 +3291,7 @@
           "start_date": "2024-03-05",
           "primary_completion_date": "2027-02-17",
           "completion_date": "2027-07-23",
-          "last_update_posted": "2026-11-02",
+          "last_update_posted": "2026-12-10",
           "results_first_posted": null,
           "has_results": false,
           "lead_sponsor": "Takeda",
@@ -3839,7 +3839,7 @@
         "latest_trial_start": "2027-01-11",
         "next_primary_completion": "2027-02-05",
         "has_results": true,
-        "last_update_posted": "2026-11-16",
+        "last_update_posted": "2026-12-10",
         "stage_first_start": {
           "Phase 3": "2023-11-06",
           "Phase 2": "2021-08-11",
@@ -4672,7 +4672,7 @@
           "title": "Aleniglipron Renal Impairment Study",
           "org_study_id": "GSBR-1290-21",
           "secondary_ids": [],
-          "overall_status": "NOT_YET_RECRUITING",
+          "overall_status": "RECRUITING",
           "last_known_status": null,
           "why_stopped": null,
           "study_type": "INTERVENTIONAL",
@@ -4684,7 +4684,7 @@
           "start_date": "2026-12",
           "primary_completion_date": "2027-03",
           "completion_date": "2027-03",
-          "last_update_posted": "2026-11-18",
+          "last_update_posted": "2026-12-04",
           "results_first_posted": null,
           "has_results": false,
           "lead_sponsor": "Gasherbrum Bio, Inc., a wholly owned subsidiary of Structure Therapeutics",
@@ -4719,7 +4719,7 @@
         "latest_trial_start": "2026-12",
         "next_primary_completion": "2027-03",
         "has_results": false,
-        "last_update_posted": "2026-11-18",
+        "last_update_posted": "2026-12-04",
         "stage_first_start": {
           "Phase 3": "2026-07-13",
           "Phase 2": "2024-10-28",
@@ -5127,7 +5127,7 @@
           "start_date": "2025-12-03",
           "primary_completion_date": "2028-12",
           "completion_date": "2028-12",
-          "last_update_posted": "2026-11-13",
+          "last_update_posted": "2026-12-08",
           "results_first_posted": null,
           "has_results": false,
           "lead_sponsor": "Generate Biomedicines",
@@ -5160,6 +5160,7 @@
             "Singapore",
             "South Africa",
             "South Korea",
+            "Taiwan",
             "United States"
           ],
           "url": "https://clinicaltrials.gov/study/NCT07276724",
@@ -5182,7 +5183,7 @@
           "start_date": "2026-01-20",
           "primary_completion_date": "2029-01",
           "completion_date": "2029-01",
-          "last_update_posted": "2026-11-17",
+          "last_update_posted": "2026-12-08",
           "results_first_posted": null,
           "has_results": false,
           "lead_sponsor": "Generate Biomedicines",
@@ -5207,6 +5208,7 @@
             "Japan",
             "Malaysia",
             "New Zealand",
+            "Puerto Rico",
             "Serbia",
             "Slovakia",
             "Spain",
@@ -5278,7 +5280,7 @@
         "latest_trial_start": "2026-01-20",
         "next_primary_completion": "2027-05",
         "has_results": false,
-        "last_update_posted": "2026-11-17",
+        "last_update_posted": "2026-12-08",
         "stage_first_start": {
           "Phase 3": "2025-12-03",
           "Phase 1": "2023-12-12"
@@ -6421,12 +6423,12 @@
           "phases": [
             "PHASE1"
           ],
-          "enrollment": 102,
+          "enrollment": 108,
           "enrollment_type": "ESTIMATED",
           "start_date": "2024-12-12",
-          "primary_completion_date": "2026-10",
+          "primary_completion_date": "2026-12",
           "completion_date": "2026-12",
-          "last_update_posted": "2026-05-14",
+          "last_update_posted": "2026-12-03",
           "results_first_posted": null,
           "has_results": false,
           "lead_sponsor": "Signet Therapeutics",
@@ -6455,12 +6457,12 @@
         "status_resolved_from_ctgov": true,
         "trial_count": 1,
         "active_trials": 1,
-        "total_enrolment": 102,
+        "total_enrolment": 108,
         "first_trial_start": "2024-12-12",
         "latest_trial_start": "2024-12-12",
-        "next_primary_completion": null,
+        "next_primary_completion": "2026-12",
         "has_results": false,
-        "last_update_posted": "2026-05-14",
+        "last_update_posted": "2026-12-03",
         "stage_first_start": {
           "Phase 1": "2024-12-12"
         }
@@ -7214,7 +7216,7 @@
           "start_date": "2026-05-04",
           "primary_completion_date": "2034-08-22",
           "completion_date": "2038-05-11",
-          "last_update_posted": "2026-11-16",
+          "last_update_posted": "2026-12-14",
           "results_first_posted": null,
           "has_results": false,
           "lead_sponsor": "Merck Sharp & Dohme LLC",
@@ -7443,7 +7445,7 @@
           "start_date": "2025-03-11",
           "primary_completion_date": "2031-09-03",
           "completion_date": "2031-09-03",
-          "last_update_posted": "2026-11-20",
+          "last_update_posted": "2026-12-14",
           "results_first_posted": null,
           "has_results": false,
           "lead_sponsor": "Merck Sharp & Dohme LLC",
@@ -7729,7 +7731,7 @@
         "latest_trial_start": "2026-05-04",
         "next_primary_completion": "2027-04-23",
         "has_results": false,
-        "last_update_posted": "2026-11-20",
+        "last_update_posted": "2026-12-14",
         "stage_first_start": {
           "Phase 3": "2023-07-19",
           "Phase 2": "2019-07-18",
@@ -8479,7 +8481,7 @@
           "start_date": "2026-02-03",
           "primary_completion_date": "2028-09",
           "completion_date": "2028-09",
-          "last_update_posted": "2026-11-24",
+          "last_update_posted": "2026-12-09",
           "results_first_posted": null,
           "has_results": false,
           "lead_sponsor": "Peptilogics",
@@ -8493,6 +8495,7 @@
             "0.9% sodium chloride"
           ],
           "countries": [
+            "Australia",
             "United Kingdom",
             "United States"
           ],
@@ -8553,7 +8556,7 @@
         "latest_trial_start": "2026-02-03",
         "next_primary_completion": "2028-09",
         "has_results": false,
-        "last_update_posted": "2026-11-24",
+        "last_update_posted": "2026-12-09",
         "stage_first_start": {
           "Phase 2": "2026-02-03",
           "Phase 1": "2022-03-31"
@@ -10556,7 +10559,7 @@
           "title": "Study Evaluation ISM9528 in Healthy Participants",
           "org_study_id": "ISM9528-000",
           "secondary_ids": [],
-          "overall_status": "RECRUITING",
+          "overall_status": "COMPLETED",
           "last_known_status": null,
           "why_stopped": null,
           "study_type": "INTERVENTIONAL",
@@ -10564,11 +10567,11 @@
             "EARLY_PHASE1"
           ],
           "enrollment": 1,
-          "enrollment_type": "ESTIMATED",
+          "enrollment_type": "ACTUAL",
           "start_date": "2026-10-29",
           "primary_completion_date": "2026-12-03",
           "completion_date": "2026-12-03",
-          "last_update_posted": "2026-11-20",
+          "last_update_posted": "2026-12-07",
           "results_first_posted": null,
           "has_results": false,
           "lead_sponsor": "InSilico Medicine Hong Kong Limited",
@@ -10593,16 +10596,16 @@
         "phase_bucket": "Phase 1",
         "ctgov_phase": "Phase 1",
         "phase_ahead_of_seed": false,
-        "status": "active",
-        "status_resolved_from_ctgov": false,
+        "status": "completed",
+        "status_resolved_from_ctgov": true,
         "trial_count": 1,
-        "active_trials": 1,
+        "active_trials": 0,
         "total_enrolment": 1,
         "first_trial_start": "2026-10-29",
         "latest_trial_start": "2026-10-29",
         "next_primary_completion": "2026-12-03",
         "has_results": false,
-        "last_update_posted": "2026-11-20",
+        "last_update_posted": "2026-12-07",
         "stage_first_start": {
           "Phase 1": "2026-10-29"
         }
@@ -10657,7 +10660,7 @@
           "start_date": "2025-07-25",
           "primary_completion_date": "2027-04",
           "completion_date": "2027-04",
-          "last_update_posted": "2026-06-16",
+          "last_update_posted": "2026-12-08",
           "results_first_posted": null,
           "has_results": false,
           "lead_sponsor": "AbCellera Biologics Inc.",
@@ -10692,7 +10695,7 @@
         "latest_trial_start": "2025-07-25",
         "next_primary_completion": "2027-04",
         "has_results": false,
-        "last_update_posted": "2026-06-16",
+        "last_update_posted": "2026-12-08",
         "stage_first_start": {
           "Phase 1": "2025-07-25"
         }
@@ -11500,6 +11503,27 @@
   ],
   "candidates": [
     {
+      "nct_id": "NCT07972458",
+      "title": "A Phase 1/2 Study of IAM217 in Advanced/Metastatic Cancers",
+      "lead_sponsor": "Iambic Therapeutics, Inc",
+      "matched_sponsor": "Iambic Therapeutics",
+      "phase": "Phase 1/2",
+      "overall_status": "NOT_YET_RECRUITING",
+      "start_date": "2026-12",
+      "conditions": [
+        "Advanced and/or Metastatic Solid Cancers",
+        "Triple Negative Breast Cancer (TNBC)",
+        "Uterine Carcinosarcoma",
+        "HPV-negative Head and Neck Squamous Cell Carcinoma"
+      ],
+      "interventions": [
+        "IAM217"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07972458",
+      "first_seen": "2026-12-15",
+      "review_status": "pending"
+    },
+    {
       "nct_id": "NCT05983523",
       "title": "A Study of PEP07 (Checkpoint Kinase 1 Inhibitor) in Patients with Advanced or Metastatic Solid Tumors",
       "lead_sponsor": "PharmaEngine",
@@ -11515,7 +11539,7 @@
         "PEP07"
       ],
       "url": "https://clinicaltrials.gov/study/NCT05983523",
-      "first_seen": "2026-11-30",
+      "first_seen": "2026-12-15",
       "review_status": "pending"
     },
     {
@@ -11534,7 +11558,7 @@
         "PEP07"
       ],
       "url": "https://clinicaltrials.gov/study/NCT05659732",
-      "first_seen": "2026-11-30",
+      "first_seen": "2026-12-15",
       "review_status": "pending"
     },
     {
@@ -11555,7 +11579,7 @@
         "LY3832479"
       ],
       "url": "https://clinicaltrials.gov/study/NCT04427501",
-      "first_seen": "2026-11-30",
+      "first_seen": "2026-12-15",
       "review_status": "pending"
     }
   ],
@@ -11563,21 +11587,86 @@
     "drugs": 75,
     "trials": 179,
     "drugs_with_trials": 66,
-    "candidates_pending": 3
+    "candidates_pending": 4
   },
   "changes_since_previous": {
-    "previous_snapshot": "2026-11-28",
-    "count": 1,
+    "previous_snapshot": "2026-11-30",
+    "count": 8,
     "changes": [
       {
         "type": "trial_status_change",
-        "drug": "NDI-101150",
-        "key": "ndi-101150",
-        "company": "Nimbus Therapeutics",
-        "nct_id": "NCT05128487",
-        "from": "ACTIVE_NOT_RECRUITING",
-        "to": "UNKNOWN",
-        "detail": "NCT05128487: ACTIVE_NOT_RECRUITING -> UNKNOWN"
+        "drug": "REC-3565",
+        "key": "rec-3565",
+        "company": "Recursion (ex-Exscientia)",
+        "nct_id": "NCT06980116",
+        "from": "RECRUITING",
+        "to": "ACTIVE_NOT_RECRUITING",
+        "detail": "NCT06980116: RECRUITING -> ACTIVE_NOT_RECRUITING"
+      },
+      {
+        "type": "results_posted",
+        "drug": "REC-2282",
+        "key": "rec-2282",
+        "company": "Recursion",
+        "nct_id": "NCT05130866",
+        "detail": "results posted for NCT05130866"
+      },
+      {
+        "type": "trial_status_change",
+        "drug": "zasocitinib",
+        "key": "zasocitinib",
+        "company": "Takeda",
+        "nct_id": "NCT06233461",
+        "from": "RECRUITING",
+        "to": "ACTIVE_NOT_RECRUITING",
+        "detail": "NCT06233461: RECRUITING -> ACTIVE_NOT_RECRUITING"
+      },
+      {
+        "type": "trial_status_change",
+        "drug": "aleniglipron",
+        "key": "aleniglipron",
+        "company": "Structure Therapeutics",
+        "nct_id": "NCT07946068",
+        "from": "NOT_YET_RECRUITING",
+        "to": "RECRUITING",
+        "detail": "NCT07946068: NOT_YET_RECRUITING -> RECRUITING"
+      },
+      {
+        "type": "enrolment_change",
+        "drug": "SIGX1094",
+        "key": "sigx1094",
+        "company": "Signet Therapeutics",
+        "nct_id": "NCT06739291",
+        "from": 102,
+        "to": 108,
+        "detail": "NCT06739291: enrolment 102 -> 108"
+      },
+      {
+        "type": "status_change",
+        "drug": "ISM9528",
+        "key": "ism9528",
+        "company": "Insilico Medicine",
+        "from": "active",
+        "to": "completed",
+        "detail": "active -> completed"
+      },
+      {
+        "type": "trial_status_change",
+        "drug": "ISM9528",
+        "key": "ism9528",
+        "company": "Insilico Medicine",
+        "nct_id": "NCT07932041",
+        "from": "RECRUITING",
+        "to": "COMPLETED",
+        "detail": "NCT07932041: RECRUITING -> COMPLETED"
+      },
+      {
+        "type": "candidate_flagged",
+        "drug": "A Phase 1/2 Study of IAM217 in Advanced/Metastatic Cancers",
+        "key": null,
+        "company": "Iambic Therapeutics, Inc",
+        "nct_id": "NCT07972458",
+        "detail": "new trial from a tracked sponsor — needs manual review"
       }
     ]
   }

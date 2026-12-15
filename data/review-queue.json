@@ -1,7 +1,29 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-15",
   "note": "Trials from tracked sponsors that are not linked to a drug in seed-list.csv. Nothing here is counted in the dashboard totals. Review each one against criteria.md, then either add a row to seed-list.csv or record a decision in data/review-decisions.json.",
   "candidates": [
+    {
+      "nct_id": "NCT07972458",
+      "title": "A Phase 1/2 Study of IAM217 in Advanced/Metastatic Cancers",
+      "lead_sponsor": "Iambic Therapeutics, Inc",
+      "matched_sponsor": "Iambic Therapeutics",
+      "phase": "Phase 1/2",
+      "overall_status": "NOT_YET_RECRUITING",
+      "start_date": "2026-12",
+      "conditions": [
+        "Advanced and/or Metastatic Solid Cancers",
+        "Triple Negative Breast Cancer (TNBC)",
+        "Uterine Carcinosarcoma",
+        "HPV-negative Head and Neck Squamous Cell Carcinoma"
+      ],
+      "interventions": [
+        "IAM217"
+      ],
+      "url": "https://clinicaltrials.gov/study/NCT07972458",
+      "first_seen": "2026-12-15",
+      "review_status": "pending",
+      "last_seen": "2026-12-15"
+    },
     {
       "nct_id": "NCT05983523",
       "title": "A Study of PEP07 (Checkpoint Kinase 1 Inhibitor) in Patients with Advanced or Metastatic Solid Tumors",
@@ -20,7 +42,7 @@
       "url": "https://clinicaltrials.gov/study/NCT05983523",
       "first_seen": "2026-11-18",
       "review_status": "pending",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-15"
     },
     {
       "nct_id": "NCT05659732",
@@ -40,7 +62,7 @@
       "url": "https://clinicaltrials.gov/study/NCT05659732",
       "first_seen": "2026-11-18",
       "review_status": "pending",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-15"
     },
     {
       "nct_id": "NCT04427501",
@@ -62,7 +84,7 @@
       "url": "https://clinicaltrials.gov/study/NCT04427501",
       "first_seen": "2026-11-18",
       "review_status": "pending",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-15"
     }
   ]
 }
